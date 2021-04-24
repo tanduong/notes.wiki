@@ -19,6 +19,13 @@ kubectl patch deployment metrics-server -n kube-system --type 'json' -p '[{"op":
 kubectl proxy
 ```
 
+### Get token
+
+```bash
+k describe secret -n kube-system
+```
+
+and look for `kubernetes.io/service-account-token`
 
 ### CLEAN UP
 

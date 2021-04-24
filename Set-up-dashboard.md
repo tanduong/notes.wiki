@@ -2,7 +2,7 @@ Source https://andrewlock.net/running-kubernetes-and-the-dashboard-with-docker-d
 
 ## SET UP
 
-```
+```bash
 # Install Kubernetes Dashboard
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.2.0/aio/deploy/recommended.yaml
 

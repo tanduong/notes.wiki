@@ -1,11 +1,8 @@
+Source https://andrewlock.net/running-kubernetes-and-the-dashboard-with-docker-desktop/
+
+## SET UP
+
 ```
-# Source https://andrewlock.net/running-kubernetes-and-the-dashboard-with-docker-desktop/
-
-
-#======================
-# SET UP
-#----------------------
-
 # Install Kubernetes Dashboard
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.2.0/aio/deploy/recommended.yaml
 
@@ -20,12 +17,12 @@ kubectl patch deployment metrics-server -n kube-system --type 'json' -p '[{"op":
 
 # Run the Kubectl proxy to allow accessing the dashboard
 kubectl proxy
+```
 
 
-#======================
-# CLEAN UP
-#----------------------
+### CLEAN UP
 
+```bash
 # Delete Metrics Server
 kubectl delete -f https://github.com/kubernetes-sigs/metrics-server/releases/download/v0.4.2/components.yaml
 
